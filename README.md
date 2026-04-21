@@ -1,6 +1,6 @@
-# 🎮 Memory Match Game - React Edition
+# 🎮 Memory Match Game
 
-A fun memory matching game with intelligent AI opponents built with React and running on localhost!
+A fun and interactive memory matching game with intelligent AI opponents built with **React**. Test your memory skills against different difficulty levels!
 
 ## Features
 
